@@ -22,7 +22,7 @@ nodes:
   - id: action
     type: action
     expected_behavior: >
-      Produce a plan.yaml conforming to noizu.run-plan/v1: identity + version,
+      Produce a plan.yaml conforming to nrp.run-plan/v1: identity + version,
       inputs with dest, artifacts, acceptance criteria as outcomes, ≥2
       milestones whose criteria name observable evidence (verify one-liners or
       inspection instructions), linear steps, utilities/checklists. No

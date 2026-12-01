@@ -91,7 +91,7 @@ Three axes — never conflate them:
 
 | Axis | Field | Governed by |
 |---|---|---|
-| Manifest language | `schema: noizu.run-plan/v<N>` | run-planner's spec (this family, v1) |
+| Manifest language | `schema: nrp.run-plan/v<N>` | run-planner's spec (this family, v1) |
 | Plan content | `version: MAJOR.MINOR.PATCH` | bump rules below |
 | Run state | `run-state.yaml` fingerprints | runner-protocol drift policy |
 
@@ -117,7 +117,7 @@ summarize to a user in one sentence.
 point at the successor, and logs a final MAJOR changelog entry. Never delete a published
 plan that in-flight runs may reference.
 
-**Schema evolution:** run-planner owns `noizu.run-plan/v*`. Additive optional fields =
+**Schema evolution:** run-planner owns `nrp.run-plan/v*`. Additive optional fields =
 minor (old runners warn+ignore); renamed/removed/semantic changes = major (old runners
 refuse). The `x-*` namespace exists precisely so authors can extend without waiting for
 schema majors.

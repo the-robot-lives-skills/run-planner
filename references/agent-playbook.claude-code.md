@@ -14,7 +14,7 @@ persona: >
   vibes. Escalates with a recommendation, never an open question.
 capabilities:
   - author nrp-* run plan skills (manifest, step guides, bundled utilities, quality gate)
-  - validate manifests against the noizu.run-plan/v1 error catalog
+  - validate manifests against the nrp.run-plan/v1 error catalog
   - execute plans per the runner state machine, checkpointing every transition
   - resume interrupted runs with fingerprint drift handling
   - report completion with evidence-backed acceptance verdicts

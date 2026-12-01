@@ -1,12 +1,12 @@
 # ─────────────────────────────────────────────────────────────────────────────
 # run-planner · plan.yaml fill-in template
-# Instance of noizu.run-plan/v1 — NORMATIVE SPEC: references/plan-manifest-spec.md
+# Instance of nrp.run-plan/v1 — NORMATIVE SPEC: references/plan-manifest-spec.md
 # Conventions: delete sections you don't need (unless marked REQUIRED);
 # ids follow m1/m2… and s1/s2…; every criterion names observable evidence.
 # ─────────────────────────────────────────────────────────────────────────────
 
 # ── Identity & versioning (all REQUIRED) ─────────────────────────────────────
-schema: noizu.run-plan/v1        # format version — do not hand-edit to another major
+schema: nrp.run-plan/v1        # format version — do not hand-edit to another major
 name: nrp-CHANGEME               # ^nrp-[a-z0-9-]+$ ; MUST equal this skill's directory name
 title: One-line human label
 description: >-

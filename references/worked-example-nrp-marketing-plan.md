@@ -62,7 +62,7 @@ Before any steps, the artifacts and acceptance criteria — the target:
 ### The complete manifest (v1.1.0)
 
 ```yaml
-schema: noizu.run-plan/v1
+schema: nrp.run-plan/v1
 name: nrp-marketing-plan
 title: Channel Marketing Plan
 description: >-

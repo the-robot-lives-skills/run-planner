@@ -1,4 +1,4 @@
-# Run Plan Manifest Specification — `plan.yaml` (`noizu.run-plan/v1`)
+# Run Plan Manifest Specification — `plan.yaml` (`nrp.run-plan/v1`)
 
 Normative reference for the run-planner skill. Every `nrp-*` run plan carries exactly one
 `plan.yaml` at its skill root. The runner parses this file to validate, execute, gate, and
@@ -17,7 +17,7 @@ annotated instance.
 
 | Field | Type | Req | Semantics |
 |---|---|---|---|
-| `schema` | string | yes | Manifest FORMAT version. Fixed form `noizu.run-plan/v<MAJOR>` (currently `noizu.run-plan/v1`). A compliant runner accepts its own major, tolerates additive minors (W001), refuses unknown majors (E001). |
+| `schema` | string | yes | Manifest FORMAT version. Fixed form `nrp.run-plan/v<MAJOR>` (currently `nrp.run-plan/v1`). A compliant runner accepts its own major, tolerates additive minors (W001), refuses unknown majors (E001). |
 | `name` | string | yes | Plan identity. MUST match `^nrp-[a-z0-9-]+$` (E002) and MUST equal the plan skill's directory name (E003). |
 | `title` | string | yes | Human label, one line. |
 | `description` | string | yes | One paragraph: what a successful run produces. Outcomes, not activities. |
@@ -127,7 +127,7 @@ A runner MUST enforce, at VALIDATE_MANIFEST (fresh run) or FINGERPRINT_CHECK (re
 
 | ID | Severity | Condition | Message pattern | Fix |
 |---|---|---|---|---|
-| E001 | error | `schema` missing or unknown major | `unsupported manifest format '<x>' (runner speaks noizu.run-plan/v1)` | regenerate/upgrade plan or runner |
+| E001 | error | `schema` missing or unknown major | `unsupported manifest format '<x>' (runner speaks nrp.run-plan/v1)` | regenerate/upgrade plan or runner |
 | W001 | warn | additive minor newer than runner knows | `manifest minor '<x>' newer than runner; proceeding leniently` | — |
 | E002 | error | `name` fails `^nrp-[a-z0-9-]+$` | `plan name '<x>' violates nrp- naming` | rename plan + directory together |
 | E003 | error | `name` ≠ plan skill directory name | `plan name '<x>' ≠ directory '<y>'` | align the two |
@@ -160,7 +160,7 @@ at run start and re-recorded at every milestone gate. It detects *any* byte chan
 ## 9. Minimal conforming example
 
 ```yaml
-schema: noizu.run-plan/v1
+schema: nrp.run-plan/v1
 name: nrp-minimal
 title: Minimal conforming plan
 description: >-

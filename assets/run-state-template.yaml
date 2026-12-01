@@ -5,7 +5,7 @@
 # Human-readable narrative lives beside it in run-log.md.
 # ─────────────────────────────────────────────────────────────────────────────
 
-schema: noizu.run-state/v1
+schema: nrp.run-state/v1
 run_id: r-YYYYMMDD-HHMMSS        # r-<UTC yyyymmdd-hhmmss>, minted at READY
 plan:
   name: nrp-CHANGEME

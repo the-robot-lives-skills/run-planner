@@ -40,9 +40,9 @@ inputs:
     - pattern: "plan resolution order"   # run mode name→path lookup, first hit wins
       format: "explicit path > $NPL_SKILL_FOLDER/run-plans/{all/,}nrp-<name> > ~/.claude/skills/nrp-<name> (harness equivalents) > <skills-repo>/skills/ai-agent-platforms/run-plans/nrp-<name> > <working-dir>/project-management/plans/nrp-<name>"
     - pattern: "<plan-dir>/plan.yaml"
-      format: noizu.run-plan/v1     # normative spec: references/plan-manifest-spec.md
+      format: nrp.run-plan/v1     # normative spec: references/plan-manifest-spec.md
     - pattern: "<runs_dir>/run-state.yaml"
-      format: noizu.run-state/v1    # machine checkpoint; resume source of truth
+      format: nrp.run-state/v1    # machine checkpoint; resume source of truth
     - pattern: "<runs_dir>/run-log.md"
       format: markdown              # human narrative
   context_expectations:
@@ -58,10 +58,10 @@ outputs:
   artifacts:
     - name: plan skill            # author mode
       path: "nrp-<slug>/"         # canonical skill layout + plan.yaml (+ references/steps/, bundled/)
-      format: noizu.run-plan/v1 manifest + markdown guides
+      format: nrp.run-plan/v1 manifest + markdown guides
     - name: run state             # run mode
       path: "<runs_dir>/run-state.yaml"
-      format: noizu.run-state/v1 — state, step statuses, gate verdicts, fingerprints
+      format: nrp.run-state/v1 — state, step statuses, gate verdicts, fingerprints
     - name: run log               # run mode
       path: "<runs_dir>/run-log.md"
       format: markdown — per-step evidence, gate records, re-baseline log, run AAR, completion report

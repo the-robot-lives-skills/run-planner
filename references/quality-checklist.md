@@ -6,7 +6,7 @@ rubric ≥ 7.0/10. A plan failing here does not run — fix the plan, not the ba
 
 ## A. Manifest validity (mechanical — all MUST pass)
 
-- ☐ `plan.yaml` parses; `schema: noizu.run-plan/v1`
+- ☐ `plan.yaml` parses; `schema: nrp.run-plan/v1`
 - ☐ `name` matches `^nrp-[a-z0-9-]+$` AND equals the plan skill directory
 - ☐ `version` is semver; `changelog` current (every MINOR/MAJOR has an entry)
 - ☐ Error catalog clean: zero E-class findings (E001–E020) when validated

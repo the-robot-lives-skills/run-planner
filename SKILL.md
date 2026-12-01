@@ -118,7 +118,7 @@ mechanics (`checklists`, `utilities` incl. bundled).
 
 | Axis | Field | Rule |
 |---|---|---|
-| Manifest language | `schema: noizu.run-plan/v1` | runners gate on major; additive minors tolerated; unknown fields warn |
+| Manifest language | `schema: nrp.run-plan/v1` | runners gate on major; additive minors tolerated; unknown fields warn |
 | Plan content | `version: MAJOR.MINOR.PATCH` | PATCH wording · MINOR additive · MAJOR gates/steps changed → in-flight runs invalidated |
 | Run state | fingerprint per gate | match — or PATCH drift, logged — resumes clean; MINOR re-baselines with consent; MAJOR invalidates |
 
@@ -183,7 +183,7 @@ Cross-references may be cyclic: load each referenced skill/plan **once per run**
 
 ### References
 
-- [plan-manifest-spec.md](references/plan-manifest-spec.md) — normative `noizu.run-plan/v1`
+- [plan-manifest-spec.md](references/plan-manifest-spec.md) — normative `nrp.run-plan/v1`
   schema: field tables, versioning semantics, interpolation, validation rules, error
   catalog E001–E020 / W001–W005, minimal conforming example.
 - [plan-authoring-guide.md](references/plan-authoring-guide.md) — decomposition,
